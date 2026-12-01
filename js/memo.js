@@ -45,7 +45,7 @@
     {
       name: 'skills',
       keys: ['skill', 'certification', 'cert', 'qualified', 'licence', 'license'],
-      reply: 'OSINT, GA4, MLEO (renewed Aug 2026), behavior detection, use of force, First Aid / CPR-C, Naloxone. Plus Python, Java, SQL, JavaScript. Full list under Skills &amp; certifications.'
+      reply: 'OSINT, GA4, MLEO (City of Toronto, completed, expired Aug 2025), behavior detection, use of force, Naloxone. Plus Python, Java, SQL, JavaScript. Full list under Skills &amp; certifications.'
     },
     {
       name: 'projects',
@@ -65,7 +65,7 @@
     {
       name: 'police',
       keys: ['police', 'opp', 'cop', 'constable', 'auxiliary'],
-      reply: 'No — he is a civilian security guard with a policing education. Police Foundations grad, OACP certificate done. Auxiliary applications in preparation — OPP and South Simcoe. Crime intelligence analyst is the long game: his Police Foundations diploma already qualifies him for the Seneca Honours Bachelor of Crime & Intelligence Analysis (advanced entry).'
+      reply: 'No — he is a civilian security guard with a policing education. Police Foundations grad, OACP certificate, completed Dec 2021 (expired). Auxiliary applications in preparation — OPP and South Simcoe. Crime intelligence analyst is the long game: his Police Foundations diploma already qualifies him for the Seneca Honours Bachelor of Crime & Intelligence Analysis (advanced entry).'
     },
     {
       name: 'contact',
